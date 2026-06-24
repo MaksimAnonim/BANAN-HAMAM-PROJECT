@@ -1,0 +1,746 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: sans-serif;
+    background-color: rgb(255, 255, 255);
+    color: rgb(50, 45, 70);
+    line-height: 1.5;
+}
+.shapka {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    background-color: rgb(255, 255, 255);
+}
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: rgb(110, 70, 190);
+}
+.logo span {
+    color: rgb(90, 50, 170);
+}
+.nav {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+.nav-link {
+    color: rgb(90, 80, 110);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+.nav-link:hover {
+    color: rgb(110, 70, 190);
+}
+.btn {
+    background: rgb(80, 50, 160);
+    border: none;
+    padding: 10px 30px;
+    border-radius: 40px;
+    font-weight: 700;
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+.btn:hover {
+    transform: scale(1.1);
+}
+.btn-outline {
+    background: transparent;
+    border: 2px solid rgb(110, 70, 190);
+    color: rgb(110, 70, 190);
+}
+.btn-outline:hover {
+    background: rgb(110, 70, 190);
+    color: rgb(255, 255, 255);
+}
+.glavnii {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 60px;
+    border-bottom: 1px solid rgba(110, 70, 190, 0.08);
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.glavnii-left {
+    flex: 1 1 400px;
+}
+.zagolovok {
+    font-size: 52px;
+    font-weight: 900;
+    margin-bottom: 20px;
+    color: rgb(110, 70, 190);
+}
+.podzagolovok {
+    font-size: 20px;
+    color: rgb(120, 110, 140);
+    max-width: 460px;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+.glavnii-btns {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.glavnii-right {
+    flex: 1 1 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.glavnii-image {
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 120px;
+    font-weight: 100;
+    color: rgba(110, 70, 190, 0.2);
+    border: 2px dashed rgba(110, 70, 190, 0.2);
+}
+.glavnii-image img {
+    width: 390px;
+    height: 390px;
+    border-radius: 35px;
+}
+.statistika {
+    padding: 60px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    border-bottom: 1px solid rgba(110, 70, 190, 0.06);
+}
+.stat-item {
+    text-align: center;
+    flex: 1 1 120px;
+}
+.stat-number {
+    font-size: 40px;
+    font-weight: 800;
+    color: rgb(110, 70, 190);
+    display: block;
+}
+.stat-label {
+    font-size: 16px;
+    color: rgb(120, 110, 140);
+    font-weight: 500;
+}
+.section-title {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 40px;
+    color: rgb(50, 45, 70);
+}
+.section-title span {
+    color:rgb(110, 70, 190);
+}
+.kursi {
+    padding: 80px 60px 60px;
+    background-color: rgb(255, 255, 255);
+}
+.grid-kursov {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.card {
+    background-color: rgb(255, 255, 255);
+    border-radius: 24px;
+    padding: 30px 20px;
+    text-align: center;
+    border: 1px solid rgba(110, 70, 190, 0.12);
+}
+.card-icon {
+    width: 68px;
+    height: 68px;
+    background: rgb(227, 219, 243);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 30px;
+    font-weight: 700;
+    color: rgb(110, 70, 190);
+    border: 1px solid rgba(110, 70, 190, 0.15);
+}
+.card-title {
+    font-size: 21px;
+    font-weight: 600;
+    color: rgb(50, 45, 70);
+    margin-bottom: 8px;
+}
+.card-desc {
+    font-size: 14px;
+    color: rgb(140, 130, 160);
+    margin-bottom: 20px;
+}
+.card-price {
+    font-size: 22px;
+    font-weight: 700;
+    color: rgb(110, 70, 190);
+    margin-bottom: 16px;
+}
+.btn-small {
+    padding: 8px 24px;
+    font-size: 14px;
+    border-radius: 30px;
+    background: white;
+    color: rgb(110, 70, 190);
+    border: 1px solid rgb(110, 70, 190);
+}
+
+.preimushchestva {
+    padding: 80px 60px;
+    background-color: rgb(248, 246, 255);
+}
+.grid-preim {
+    display: flex;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.preim-block {
+    text-align: center;
+    padding: 16px 10px;
+    border-radius: 20px;
+}
+.preim-icon {
+    font-size: 34px;
+    font-weight: 300;
+    color: rgb(110, 70, 190);
+    margin-bottom: 14px;
+    display: block;
+    background: rgba(110, 70, 190, 0.08);
+    width: 64px;
+    height: 64px;
+    line-height: 64px;
+    border-radius: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid rgba(110, 70, 190, 0.15);
+}
+.preim-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(50, 45, 70);
+    margin-bottom: 6px;
+}
+.preim-text {
+    font-size: 14px;
+    color: rgb(140, 130, 160);
+}
+.prepodavateli {
+    padding: 80px 60px 60px;
+    background-color: rgb(255, 255, 255);
+}
+.grid-prepod {
+    display: flex;
+    gap: 160px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.prepod-card {
+    text-align: center;
+    padding: 20px 10px;
+    border-radius: 20px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgba(110, 70, 190, 0.08);
+}
+.prepod-photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: rgb(110, 70, 190);
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: 600;
+    color: rgb(255, 255, 255);
+}
+.prepod-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: rgb(50, 45, 70);
+}
+.prepod-role {
+    font-size: 14px;
+    color: rgb(140, 130, 160);
+}
+.kak-uchim {
+    padding: 80px 60px;
+    background-color: rgb(248, 246, 255);
+}
+.steps {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+}
+.step {
+    flex: 1 1 140px;
+    text-align: center;
+    position: relative;
+    background: rgb(255, 255, 255);
+    padding: 20px 10px;
+    border-radius: 20px;
+}
+.step-number {
+    display: inline-block;
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+    border-radius: 50%;
+    background: rgb(110, 70, 190);
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+.step-title {
+    font-weight: 600;
+    font-size: 18px;
+    color: rgb(50, 45, 70);
+    margin-bottom: 4px;
+}
+.step-desc {
+    font-size: 14px;
+    color: rgb(140, 130, 160);
+}
+.otzivi {
+    padding: 80px 60px 60px;
+    background-color: rgb(255, 255, 255);
+}
+.grid-otzivov {
+    display: flex;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.otziv {
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 26px 22px;
+    border-left: 5px solid rgb(110, 70, 190);
+}
+
+.otziv-text {
+    font-size: 15px;
+    color: rgb(80, 70, 100);
+    font-style: italic;
+    margin-bottom: 18px;
+}
+.otziv-author {
+    font-weight: 700;
+    color: rgb(50, 45, 70);
+    font-size: 16px;
+}
+.otziv-role {
+    font-size: 13px;
+    color: rgb(160, 150, 180);
+}
+.prisoedinyaysya {
+    padding: 80px 60px;
+    background: rgb(110, 70, 190);
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+.prisoedinyaysya .section-title {
+    color: rgb(255, 255, 255);
+}
+.prisoedinyaysya .section-title span {
+    background: white;
+}
+.prisoed-text {
+    font-size: 18px;
+    max-width: 500px;
+    margin: 0 auto 30px;
+}
+.prisoed-btn {
+    background: rgb(255, 255, 255);
+    color: rgb(110, 70, 190);
+}
+.prisoed-btn:hover {
+    transform: scale(1.1);
+}
+.podval {
+    background-color: rgb(40, 35, 55);
+    padding: 36px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+.podval-logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+}
+.podval-logo span {
+    color: rgb(180, 150, 240);
+}
+.podval-links {
+    display: flex;
+    gap: 30px;
+}
+.podval-links a {
+    color: rgb(200, 195, 220);
+    text-decoration: none;
+    font-size: 14px;
+}
+.podval-links a:hover {
+    color: rgb(180, 150, 240);
+}
+.podval-copy {
+    font-size: 14px;
+    color: rgb(160, 155, 185);
+}
+
+@media (max-width: 1200px) {
+  .grid-kursov {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .card {
+    flex: 0 1 calc(50% - 30px);
+    max-width: 400px;
+  }
+  .grid-prepod {
+    gap: 80px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .prepod-card {
+    flex: 0 1 200px;
+  }
+}
+
+@media (max-width: 992px) {
+  .shapka {
+    padding: 15px 30px;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .nav {
+    gap: 20px;
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+  .glavnii {
+    padding: 50px 30px;
+    flex-direction: column;
+    text-align: center;
+  }
+  .glavnii-left {
+    flex: 1 1 auto;
+  }
+  .zagolovok {
+    font-size: 40px;
+  }
+  .podzagolovok {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .glavnii-btns {
+    justify-content: center;
+  }
+  .glavnii-right {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+  .glavnii-image {
+    height: 300px;
+    max-width: 300px;
+  }
+  .glavnii-image img {
+    width: 290px;
+    height: 290px;
+  }
+  .statistika {
+    padding: 40px 30px;
+    gap: 20px;
+  }
+  .stat-number {
+    font-size: 32px;
+  }
+  .kursi {
+    padding: 60px 30px;
+  }
+  .grid-kursov {
+    gap: 20px;
+  }
+  .card {
+    flex: 0 1 calc(50% - 20px);
+  }
+  .preimushchestva {
+    padding: 60px 30px;
+  }
+  .grid-preim {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+  .preim-block {
+    flex: 0 1 200px;
+  }
+  .prepodavateli {
+    padding: 60px 30px;
+  }
+  .grid-prepod {
+    gap: 40px;
+  }
+  .kak-uchim {
+    padding: 60px 30px;
+  }
+  .steps {
+    justify-content: center;
+  }
+  .step {
+    flex: 0 1 160px;
+  }
+  .otzivi {
+    padding: 60px 30px;
+  }
+  .grid-otzivov {
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+  }
+  .otziv {
+    flex: 0 1 calc(50% - 30px);
+  }
+  .prisoedinyaysya {
+    padding: 60px 30px;
+  }
+  .podval {
+    padding: 30px 30px;
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+  .podval-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .shapka {
+    padding: 12px 16px;
+  }
+  .logo {
+    font-size: 22px;
+  }
+  .nav {
+    gap: 12px;
+    font-size: 14px;
+  }
+  .nav-link {
+    font-size: 14px;
+  }
+  .btn {
+    padding: 8px 20px;
+    font-size: 13px;
+  }
+  .glavnii {
+    padding: 30px 16px;
+    gap: 20px;
+  }
+  .zagolovok {
+    font-size: 32px;
+  }
+  .podzagolovok {
+    font-size: 17px;
+  }
+  .glavnii-image {
+    height: 220px;
+    max-width: 220px;
+  }
+  .glavnii-image img {
+    width: 210px;
+    height: 210px;
+  }
+  .statistika {
+    padding: 30px 16px;
+    gap: 10px;
+  }
+  .stat-item {
+    flex: 1 1 80px;
+  }
+  .stat-number {
+    font-size: 26px;
+  }
+  .stat-label {
+    font-size: 13px;
+  }
+  .section-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  .kursi {
+    padding: 40px 16px;
+  }
+  .grid-kursov {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card {
+    flex: 0 1 auto;
+    width: 100%;
+    max-width: 360px;
+  }
+  .preimushchestva {
+    padding: 40px 16px;
+  }
+  .grid-preim {
+    flex-direction: column;
+    align-items: center;
+  }
+  .preim-block {
+    flex: 0 1 auto;
+    width: 100%;
+    max-width: 300px;
+  }
+  .prepodavateli {
+    padding: 40px 16px;
+  }
+  .grid-prepod {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  .prepod-card {
+    flex: 0 1 auto;
+    width: 100%;
+    max-width: 260px;
+  }
+  .kak-uchim {
+    padding: 40px 16px;
+  }
+  .steps {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .step {
+    flex: 0 1 auto;
+    width: 100%;
+    max-width: 280px;
+  }
+  .otzivi {
+    padding: 40px 16px;
+  }
+  .grid-otzivov {
+    flex-direction: column;
+    align-items: center;
+  }
+  .otziv {
+    flex: 0 1 auto;
+    width: 100%;
+    max-width: 400px;
+  }
+  .prisoedinyaysya {
+    padding: 40px 16px;
+  }
+  .prisoed-text {
+    font-size: 16px;
+  }
+  .podval {
+    padding: 24px 16px;
+    gap: 12px;
+  }
+  .podval-logo {
+    font-size: 18px;
+  }
+  .podval-links {
+    gap: 16px;
+  }
+  .podval-links a {
+    font-size: 13px;
+  }
+  .podval-copy {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .shapka {
+    padding: 10px 12px;
+  }
+  .logo {
+    font-size: 18px;
+  }
+  .nav {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .nav-link {
+    font-size: 12px;
+  }
+  .btn {
+    padding: 6px 14px;
+    font-size: 12px;
+  }
+  .zagolovok {
+    font-size: 26px;
+  }
+  .podzagolovok {
+    font-size: 15px;
+  }
+  .glavnii-image {
+    height: 160px;
+    max-width: 160px;
+  }
+  .glavnii-image img {
+    width: 150px;
+    height: 150px;
+  }
+  .glavnii-btns {
+    gap: 10px;
+  }
+  .stat-number {
+    font-size: 22px;
+  }
+  .section-title {
+    font-size: 24px;
+  }
+  .card-title {
+    font-size: 18px;
+  }
+  .card-price {
+    font-size: 18px;
+  }
+  .preim-title {
+    font-size: 17px;
+  }
+  .step-title {
+    font-size: 16px;
+  }
+  .otziv-text {
+    font-size: 14px;
+  }
+}
